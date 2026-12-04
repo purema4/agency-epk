@@ -2,5 +2,5 @@
 # Dependabot (.github/dependabot.yml) proposes upgrades as PRs, which CI tests before merge.
 fastapi==0.141.1
 uvicorn[standard]==0.53.0
-httpx==0.28.1
+httpx==0.29.0
 pydantic-settings==2.15.0
